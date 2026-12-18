@@ -27,7 +27,7 @@ export const CATEGORIES_DATA: CategoryData[] = [
     items: [
       { title: 'ChatGPT', url: 'https://chatgpt.com/', desc: 'OpenAI的对话AI助手' },
       { title: 'Google AI Studio', url: 'https://aistudio.google.com/prompts/new_chat', desc: '谷歌AI开发平台' },
-      { title: 'Claude', url: 'https://claude.ai/', desc: 'Anthropic的AI助手' },
+      { title: 'Muse.ai', url: 'https://www.muse.ai', desc: '新一代AI音视频搜索与托管平台' },
       { title: 'Gemini', url: 'https://gemini.google.com/app', desc: '谷歌多模态AI' },
       { title: 'Grok', url: 'https://grok.com/', desc: 'X平台AI助手' },
       { title: '豆包', url: 'https://www.doubao.com/chat/', desc: '字节跳动AI助手' }
